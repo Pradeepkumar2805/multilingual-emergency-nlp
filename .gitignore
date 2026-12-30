@@ -13,6 +13,4 @@ __pycache__/
 *.safetensors
 
 # Large raw/training datasets
-Dataset/
-data/en_train.csv
-data/trilingual_train.csv.vscode/
+.vscode
