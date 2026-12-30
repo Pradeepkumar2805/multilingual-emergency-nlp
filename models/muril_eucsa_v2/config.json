@@ -1,0 +1,84 @@
+{
+  "model_name": "google/muril-base-cased",
+  "labels": [
+    "None",
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "ta"
+  ],
+  "train_file": "trilingual_train.csv",
+  "val_file": "trilingual_val.csv",
+  "init_ckpt": "/content/drive/MyDrive/nlp_project/models/muril_eucsa/model.pt",
+  "max_len": 64,
+  "temperature": 0.95806,
+  "mc_passes": 8,
+  "high_thresh": 0.3,
+  "defer_thresh": 0.65,
+  "freeze_emb": false,
+  "val_best_macro_f1": 0.7581,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "hedge_pos_weight": 5.8919,
+  "results": {
+    "en": {
+      "acc": 0.798,
+      "macro_f1": 0.7982,
+      "safe_macro_f1": 0.7977,
+      "emg_f1": 0.941,
+      "high_recall_raw": 0.856,
+      "high_recall_safe": 0.88,
+      "high_undertriage_raw": 18,
+      "high_undertriage_safe": 15,
+      "ece": 0.0622,
+      "brier": 0.2949,
+      "mean_entropy": 0.6873,
+      "mean_mc_std": 0.0445,
+      "mean_type1_hedge": 0.1923,
+      "defer_rate": 0.216,
+      "delta_f1_vs_en": 0.0
+    },
+    "hi": {
+      "acc": 0.752,
+      "macro_f1": 0.7523,
+      "safe_macro_f1": 0.747,
+      "emg_f1": 0.9344,
+      "high_recall_raw": 0.84,
+      "high_recall_safe": 0.872,
+      "high_undertriage_raw": 20,
+      "high_undertriage_safe": 16,
+      "ece": 0.0528,
+      "brier": 0.348,
+      "mean_entropy": 0.755,
+      "mean_mc_std": 0.0505,
+      "mean_type1_hedge": 0.1775,
+      "defer_rate": 0.258,
+      "delta_f1_vs_en": -0.0459
+    },
+    "ta": {
+      "acc": 0.752,
+      "macro_f1": 0.7517,
+      "safe_macro_f1": 0.7477,
+      "emg_f1": 0.9294,
+      "high_recall_raw": 0.84,
+      "high_recall_safe": 0.896,
+      "high_undertriage_raw": 20,
+      "high_undertriage_safe": 13,
+      "ece": 0.0407,
+      "brier": 0.3575,
+      "mean_entropy": 0.7476,
+      "mean_mc_std": 0.0511,
+      "mean_type1_hedge": 0.1654,
+      "defer_rate": 0.274,
+      "delta_f1_vs_en": -0.0465
+    }
+  }
+}

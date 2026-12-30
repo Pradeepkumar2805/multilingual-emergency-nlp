@@ -1,0 +1,18 @@
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets / API keys (e.g. Gemini key)
+.env
+
+# Large model weights (>100 MB)
+*.pt
+*.bin
+*.safetensors
+
+# Large raw/training datasets
+Dataset/
+data/en_train.csv
+data/trilingual_train.csv.vscode/

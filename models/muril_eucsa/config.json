@@ -1,0 +1,93 @@
+{
+  "model_name": "google/muril-base-cased",
+  "labels": [
+    "None",
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "max_len": 64,
+  "temperature": 0.87964,
+  "mc_passes": 8,
+  "high_thresh": 0.3,
+  "defer_thresh": 0.65,
+  "freeze_emb": false,
+  "val_best_macro_f1": 0.7609,
+  "class_weights": [
+    0.6422,
+    0.5836,
+    3.3462,
+    2.323
+  ],
+  "hedge_pos_weight": 5.6166,
+  "results": {
+    "en": {
+      "acc": 0.804,
+      "macro_f1": 0.8049,
+      "safe_macro_f1": 0.8067,
+      "emg_f1": 0.9481,
+      "high_recall_raw": 0.856,
+      "high_recall_safe": 0.872,
+      "high_undertriage_raw": 18,
+      "high_undertriage_safe": 16,
+      "ece": 0.0447,
+      "brier": 0.2844,
+      "mean_entropy": 0.6234,
+      "mean_mc_std": 0.0475,
+      "mean_type1_hedge": 0.212,
+      "defer_rate": 0.16,
+      "delta_f1_vs_en": 0.0
+    },
+    "hi": {
+      "acc": 0.72,
+      "macro_f1": 0.7178,
+      "safe_macro_f1": 0.7084,
+      "emg_f1": 0.9353,
+      "high_recall_raw": 0.808,
+      "high_recall_safe": 0.832,
+      "high_undertriage_raw": 24,
+      "high_undertriage_safe": 21,
+      "ece": 0.0642,
+      "brier": 0.384,
+      "mean_entropy": 0.6736,
+      "mean_mc_std": 0.0561,
+      "mean_type1_hedge": 0.1938,
+      "defer_rate": 0.206,
+      "delta_f1_vs_en": -0.0871
+    },
+    "ta": {
+      "acc": 0.736,
+      "macro_f1": 0.7336,
+      "safe_macro_f1": 0.7281,
+      "emg_f1": 0.9369,
+      "high_recall_raw": 0.808,
+      "high_recall_safe": 0.84,
+      "high_undertriage_raw": 24,
+      "high_undertriage_safe": 20,
+      "ece": 0.0519,
+      "brier": 0.3897,
+      "mean_entropy": 0.665,
+      "mean_mc_std": 0.0554,
+      "mean_type1_hedge": 0.1843,
+      "defer_rate": 0.212,
+      "delta_f1_vs_en": -0.0713
+    },
+    "tanglish": {
+      "acc": 0.414,
+      "macro_f1": 0.3576,
+      "safe_macro_f1": 0.3609,
+      "emg_f1": 0.5395,
+      "high_recall_raw": 0.408,
+      "high_recall_safe": 0.464,
+      "high_undertriage_raw": 74,
+      "high_undertriage_safe": 67,
+      "ece": 0.37,
+      "brier": 0.8978,
+      "mean_entropy": 0.6545,
+      "mean_mc_std": 0.0859,
+      "mean_type1_hedge": 0.1452,
+      "defer_rate": 0.216,
+      "delta_f1_vs_en": -0.4473
+    }
+  }
+}
